@@ -3,8 +3,8 @@ The Math class is extremely useful. It contains methods for common calculations 
 |Method|Result|
 |:-|:-|
 |`Remap()`|Remaps an input value from A to B.|
-|`Distance()`|Returns the distance between two values.|
-|`Direction`|Gets the direction from A to B.|
+|`Distance()`|Calculates the distance between two values.|
+|`Direction()`|Gets the direction from A to B.|
 |`SnapToGrid()`|Snaps the input value to a grid.|
 |`Shortest()`|Returns the shortest vector length from an array of vectors.|
 |`Longest()`|Returns the longest vector length value from an array of vectors.|
