@@ -10,4 +10,4 @@ This is useful whenever you need a timed event or repeating timed event. The Eve
 |:-|:-|
 |`onDurationReached`|Called when the duration is reached. Will also be called if the timer is set to repeat.|
 
-This component makes use of the [Timer](Utilities/timer) class.
+This component makes use of the [Timer](Utilities#timer) class.
