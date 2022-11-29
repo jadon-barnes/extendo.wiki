@@ -1,6 +1,6 @@
 # Event Visibility Component
 
-This component will invoke a Unity Event when object it's attached to goes in or out of range of the game's render view. For this component to work, a component type of `Renderer` must be attached to the same game object.
+This component will invoke a Unity Event when the object it's attached to goes in or out of range of the game's render view. For this component to work, a component type of `Renderer` must be attached alongside this component.
 
 <img width="562" alt="Screenshot 2022-11-28 at 19 23 33" src="https://user-images.githubusercontent.com/48486387/204415373-71429e17-655c-46c2-a561-2fed312a1703.png">
 
