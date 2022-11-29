@@ -22,10 +22,6 @@ The Math class is extremely useful. It contains methods for common calculations 
 
 This class is used to quickly add timers to your scripts. Simply create a new instance of the class and call `Update()` to automatically process the timer.
 
-|Constructor|
-|:-|
-|`Timer(duration [Optional], repeat [Optional], onDurationReached [Optional])`|
-
 |Property|Description|
 |:-|:-|
 |`duration`|The duration of the timer.|
