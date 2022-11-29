@@ -50,3 +50,8 @@ This class is used to quickly add timers to your scripts. Simply create a new in
 |`Update(time)`|Updates the timer by injecting the time manually.|
 |`Update()`|Updates the timer automatically with `Time.deltaTime`.|
 |`Reset()`|Resets the timer back to 0.|
+
+# State Machine
+This section is currently under construction.
+## State
+This section is currently under construction.
