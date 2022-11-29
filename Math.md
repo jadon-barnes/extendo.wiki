@@ -12,5 +12,5 @@ The Math class is extremely useful. It contains methods for common calculations 
 |`DampAngle()`|Lerp-based smooth interpolation for angle values that is NOT affected by frame rate.|
 |`Spring()`|Creates a spring effect from the input value.|
 |`SpringRotation()`|Creates a spring effect for rotation values.|
-|`SpringForce()`|Provides the force needed to create a spring effect.|
+|`SpringForce()`|Calculates the force needed to create a spring effect.|
 |`RotateAround()`|Rotates a vector point around a pivot point.|
